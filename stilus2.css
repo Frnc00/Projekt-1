@@ -1,0 +1,149 @@
+body {
+    background-color: rgb(224, 224, 224);
+}
+
+
+#egy {
+    background-color: rgb(59, 59, 59);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-size: 40px;
+    font-family: sans-serif;
+    font-style: italic;
+    padding-bottom: 13px;
+    padding-top: 10px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.egy {
+    background-color: rgb(59, 59, 59);
+    color: rgb(187, 187, 187);
+    list-style: none;
+    display: flex;
+    padding: 10px;
+    margin-top: 0;
+    font-size: 30px;
+    font-family: sans-serif;
+    text-align: center;
+    justify-content: space-around;
+    margin-bottom: 10px;
+    opacity: 80%;
+}
+
+.tartalom {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin: 40px auto;
+    padding:0 20px;
+    font-family: sans-serif;
+}
+
+.bal {
+    flex: 1;
+    text-align: left;
+    font-size: 27px;
+}
+
+.jobb {
+    flex: 1.5;
+    margin: 0 auto;
+}
+
+.bal ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.bal li {
+    margin-bottom: 8px;
+}
+
+.jobb iframe {
+    border-radius: 20px;
+}
+
+.urlapmondat {
+    font-style: italic;
+}
+
+button, input[type="submit"]{
+    width: 150px;
+    font-size: 30px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.urlap {
+    padding: 20px;
+    font-family: sans-serif;
+    font-style: italic;
+    color: black;
+    background-color: #ffffff;
+    border-radius: 10%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 700px;
+    border: 1px solid black;
+    font-size: 26px;
+}
+
+.lablec {
+    background-color: #333; 
+    color: white;
+    padding: 20px 20px 10px;
+    margin-top: 50px; 
+    font-family: Arial, sans-serif;
+    height: 220px;
+    width: 98%;
+}
+
+.lablec-törzs {
+    display: flex;
+    color: white;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.szöveg1 {
+    flex: 1;
+    margin: 10px;
+    min-width: 200px;
+}
+
+.szöveg1 h3 {
+    border-bottom: 2px solid #555;
+    color: white;
+    padding-bottom: 10px;
+}
+
+.szöveg1 ul {
+    list-style: none;
+    padding: 0;
+}
+
+.szöveg1 a {
+    color: #ccc;
+    text-decoration: none;
+}
+
+.lablec-also {
+    text-align: center;
+    margin-top: 30px;
+    border-top: 1px solid #444;
+    padding-top: 20px;
+    font-size: 0.8rem;
+    color: #888;
+}

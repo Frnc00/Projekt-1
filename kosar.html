@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>StudentHub Shop - Kosár</title>
+    <link rel="stylesheet" href="stilus3.css">
+</head>
+<body>
+    <header>
+    <p id="egy">StudentHub Shop</p>
+    <div class="egy">
+        <a href="fooldal.html">Webshop</a>
+        <a href="rolunk.html">Rólunk</a>
+        <a href="kosar.html">Kosár <span id="kosar-szamlalo">(0)</span> 🛒</a>
+    </div>
+    </header>
+
+    <div class="kosar-kontener">
+        <h2>A kosarad tartalma</h2>
+        
+        <div id="kosar-lista"></div>
+
+        <div class="vegosszeg-doboz">
+            Összesen: <span id="teljes-osszeg">0</span> Ft
+        </div>
+
+        <div class="gombok-sor">
+            <a href="fooldal.html" class="gomb vasarlas-gomb">← Vásárlás folytatása</a>
+            <button onclick="fizetes()" class="gomb fizetes-gomb">Tovább a fizetéshez →</button>
+        </div>
+    </div>
+
+    <footer class="lablec">
+        <div class="lablec-törzs">
+            <div class="szöveg1">
+                <h3>StudentHub Shop</h3>
+                <p>Segítünk túlélni az iskolai éveket egy pár hasznos eszközzel!</p>
+            </div>
+            <div class="szöveg1">
+                <h3>Információk</h3>
+                <ul>
+                    <li><a>Nemsokára!</a></li>
+                </ul>
+            </div>
+            <div class="szöveg1">
+                <h3>Kövess minket</h3>
+                <p>Instagram | Facebook </p>
+            </div>
+        </div>
+        <div class="lablec-also">
+            &copy; 2026 StudentHub Shop
+        </div>
+    </footer>
+
+
+<script>
+        document.addEventListener("DOMContentLoaded", function() {
+            megjelenitKosar();
+        });
+
+        function megjelenitKosar() {
+            let kosar = JSON.parse(localStorage.getItem('webshop_kosar')) || [];
+            let listaKontener = document.getElementById('kosar-lista');
+            let vegosszegSzolo = document.getElementById('teljes-osszeg');
+            let fejlecSzamlalo = document.getElementById('kosar-szamlalo');
+            
+            fejlecSzamlalo.innerText = "(" + kosar.length + ")";
+            
+            listaKontener.innerHTML = "";
+            
+            if (kosar.length === 0) {
+                listaKontener.innerHTML = "<p class='ures-uzeneth'>A kosarad jelenleg üres.</p>";
+                vegosszegSzolo.innerText = "0";
+                return;
+            }
+
+            let osszeg = 0;
+
+            kosar.forEach((termek, index) => {
+                osszeg += termek.termekAr;
+
+                listaKontener.innerHTML += `
+                    <div class="kosar-elem">
+                        <div>
+                            <strong>${termek.termekNev}</strong>
+                        </div>
+                        <div>
+                            <span>${termek.termekAr} Ft</span>
+                            <button class="torles-gomb" onclick="elemTorlese(${index})" style="margin-left: 20px;">Törlés</button>
+                        </div>
+                    </div>
+                `;
+            });
+
+            vegosszegSzolo.innerText = osszeg;
+        }
+
+        function elemTorlese(index) {
+            let kosar = JSON.parse(localStorage.getItem('webshop_kosar')) || [];
+            
+            kosar.splice(index, 1);
+            
+            localStorage.setItem('webshop_kosar', JSON.stringify(kosar));
+            
+            megjelenitKosar();
+        }
+        
+</script>
+</body>
+</html>

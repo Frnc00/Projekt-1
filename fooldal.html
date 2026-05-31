@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudentHub Shop</title>
+    <link rel="stylesheet" href="stilus1.css">
+</head>
+<body>
+    <header>
+    <p id="egy">StudentHub Shop</p>
+    <div class="egy">
+        <a href="fooldal.html">Webshop</a>
+        <a href="rolunk.html">Rólunk</a>
+        <a href="kosar.html">Kosár <span id="kosar-szamlalo">(0)</span> 🛒</a>
+    </div>
+    </header>
+
+    <div class="flexdoboz">
+    
+    <div class="ketto">
+        <img src="Túlélő Kávé.png">
+        <h3>Túlélő kávé</h3>
+        <p>Nehéz a reggeli felkelés? Akkor ez a legjobb termékünk számodra! Különleges összetevőinek köszöhetően egész napos aktivitást nyújt, akár egy bögre után is!</p>
+        <ul>
+            <li>Ár: 2000 Ft.</li>
+            <li>Kiszerelés: 1 kg.</li>
+        </ul>
+        <button onclick="kosarbaRak('Túlélő kávé', 2000)" class="doboz">Kosárba</button>
+    </div>
+
+    <div class="harom">
+        <img src="motiv.csomag.png">
+        <h3>Motivációs csomag</h3>
+        <p>Vedd meg ezt a csomagunkat ha szeretnél egy agyserkentő granolacsomagot és egy jegyzetfüztet a gondolatok összeszedésére.</p>
+        <ul>
+            <li>Ár: 4500 Ft.</li>
+            <li>Csomag tartalma: jegyzetfüzet, diákcsemege, vászonszatyor</li>
+        </ul>
+        <button onclick="kosarbaRak('Motivációs csomag', 4500)" class="doboz">Kosárba</button>
+    </div>
+
+    <div class="negy">
+        <img src="nyugalom kapszula.png">
+        <h3>Nyugalom kapszula</h3>
+        <p>Teljesen kikészít a dolgozat előtti 10 perc? Vegyél be egy Nyugalom kapszulát és ezután garantáltan meglesz a dolgozat és nem készülsz ki idegileg!</p>
+        <ul>
+            <li>Ár: 6500 Ft.</li>
+            <li>Kiszerelés: 60 db.</li>
+        </ul>
+        <button onclick="kosarbaRak('Nyugalom kapszula', 6500)" class="doboz">Kosárba</button>
+    </div>
+
+    <div class="öt">
+        <img src="puskatoll.png" class="kep">
+        <h3>"Dolgozatot segítő" Toll</h3>
+        <p>Elfelejtettél tanulni a következő dolgozatra? Szerezd be a legjobb tollat a piacon ami segítséget nyújt a beépített kihúzhatós cetlivel! </p>
+        <ul>
+            <li>Ár: 1700 Ft.</li>
+            <li>Csomag: toll, 2 betét</li>
+        </ul>
+        <button onclick="kosarbaRak('Dolgozatot segítő Toll', 1700)" class="doboz">Kosárba</button>
+    </div>
+
+    </div>
+
+    <br><br>
+
+    <div class="flexdoboz">
+        <div class="hat">
+            <img src="zsebkendo.png" class="kep">
+            <h3>Prémium zsebkendő</h3>
+            <p>A három réteg miatt azonnal felszívja a nedvességet és a különleges illatta nyugtató hatással van az idegrendszerre!</p>
+            <ul>
+                <li>Ár: 600 Ft.</li>
+                <li>Kiszerelés: 100 db</li>
+            </ul>
+            <button onclick="kosarbaRak('Prémium zsebkendő', 600)" class="doboz">Kosárba</button>
+        </div>
+
+        <div class="het">
+            <img src="ebreszto.png" class="kep">
+            <h3>Okos-ébresztő</h3>
+            <p>Ez az óra minden csörgésnél levon 100 Ft-ot a számládról ha nem nyomod ki egy idő után. Emiatt 100% hogy felébredsz!</p>
+            <ul>
+                <li>Ár: 7100 Ft.</li>
+                <li>Szín: Sárga-raktáron, Fekete-nincs</li>
+            </ul>
+            <button onclick="kosarbaRak('Okos-ébresztő', 7100)" class="doboz">Kosárba</button>
+        </div>
+
+    </div>
+
+
+
+    <footer class="lablec">
+        <div class="lablec-törzs">
+            <div class="szöveg1">
+                <h3>StudentHub Shop</h3>
+                <p>Segítünk túlélni az iskolai éveket egy pár hasznos eszközzel!</p>
+            </div>
+            <div class="szöveg1">
+                <h3>Információk</h3>
+                <ul>
+                    <li><a>Nemsokára!</a></li>
+                </ul>
+            </div>
+            <div class="szöveg1">
+                <h3>Kövess minket</h3>
+                <p>Instagram | Facebook </p>
+            </div>
+        </div>
+        <div class="lablec-also">
+            &copy; 2026 StudentHub Shop
+        </div>
+    </footer>
+
+<script>
+        document.addEventListener("DOMContentLoaded", function() {
+            frissitKosarSzamlalo();
+        });
+
+        function kosarbaRak(nev, ar) {
+            let kosar = JSON.parse(localStorage.getItem('webshop_kosar')) || [];
+
+            kosar.push({ termekNev: nev, termekAr: ar });
+
+            localStorage.setItem('webshop_kosar', JSON.stringify(kosar));
+
+            frissitKosarSzamlalo();
+
+            
+        }
+
+        function frissitKosarSzamlalo() {
+            let kosar = JSON.parse(localStorage.getItem('webshop_kosar')) || [];
+            document.getElementById('kosar-szamlalo').innerText = "(" + kosar.length + ")";
+        }
+    </script>
+</body>
+</html>

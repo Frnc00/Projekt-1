@@ -1,0 +1,160 @@
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color:rgb(224, 224, 224);
+        }
+        
+        .egy {
+            background-color: rgb(59, 59, 59);
+            color: rgb(187, 187, 187);
+            list-style: none;
+            display: flex;
+            padding: 10px;
+            margin-top: 0;
+            font-size: 30px;
+            font-family: sans-serif;
+            text-align: center;
+            justify-content: space-around;
+            margin-bottom: 10px;
+            opacity: 80%;
+        }
+        
+        a {
+            text-decoration: none;
+            color: white;
+        }
+
+        #egy {
+            background-color: rgb(59, 59, 59);
+            color: rgb(255, 255, 255);
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 0;
+            font-size: 40px;
+            font-family: sans-serif;
+            font-style: italic;
+            padding-bottom: 13px;
+            padding-top: 10px;
+        }
+        
+        .kosar-kontener {
+            max-width: 800px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+        
+        h2 {
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .kosar-elem {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .torles-gomb {
+            background-color: #ff4d4d;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .torles-gomb:hover {
+            background-color: #ff1a1a;
+        }
+
+        .vegosszeg-doboz {
+            text-align: right;
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        .ures-uzeneth {
+            text-align: center;
+            color: #888;
+            font-style: italic;
+        }
+
+        .gombok-sor {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+        }
+
+        .gomb {
+            padding: 10px 20px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .vasarlas-gomb {
+            background-color: #eee;
+            color: #333;
+        }
+
+        .fizetes-gomb {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+        }
+
+        .lablec {
+            background-color: #333; 
+            color: white;
+            padding: 20px 20px 10px;
+            margin-top: 236px; 
+            font-family: Arial, sans-serif;
+            height: 220px;
+            width: 98%;
+        }
+
+        .lablec-törzs {
+            display: flex;
+            color: white;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .szöveg1 {
+            flex: 1;
+            margin: 10px;
+            min-width: 200px;
+        }
+
+        .szöveg1 h3 {
+            border-bottom: 2px solid #555;
+            color: white;
+            padding-bottom: 10px;
+        }
+
+        .szöveg1 ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .szöveg1 a {
+            color: #ccc;
+            text-decoration: none;
+        }
+
+        .lablec-also {
+            text-align: center;
+            margin-top: 30px;
+            border-top: 1px solid #444;
+            padding-top: 20px;
+            font-size: 0.8rem;
+            color: #888;
+        }

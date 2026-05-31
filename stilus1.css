@@ -1,0 +1,200 @@
+body {
+    background-color: rgb(224, 224, 224);
+}
+
+.flexdoboz {
+    display: flex;
+    gap: 43px;
+}
+
+a:hover {
+    color: rgb(255, 255, 255);
+}
+
+#egy {
+    background-color: rgb(59, 59, 59);
+    color: white;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-size: 40px;
+    font-family: sans-serif;
+    font-style: italic;
+    padding-bottom: 13px;
+    padding-top: 10px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.egy {
+    background-color: rgb(59, 59, 59);
+    color: white;
+    list-style: none;
+    display: flex;
+    padding: 10px;
+    margin-top: 0;
+    font-size: 30px;
+    font-family: sans-serif;
+    text-align: center;
+    justify-content: space-around;
+    margin-bottom: 10px;
+    opacity: 80%;
+}
+
+
+.ketto {
+    width: 398px;
+    border: 1px solid black;
+    padding: 20px;
+    text-align: justify;
+    background-color: rgb(173, 173, 173);
+    color: rgb(0, 0, 0);
+    font-family: sans-serif;
+    font-size: 20px;
+}
+
+
+img {
+    width: 400px;
+}
+h3 {
+    color: rgb(0, 0, 0);
+    font-style: italic;
+}
+
+
+.harom {
+    width: 398px;
+    border: 1px solid black;
+    padding: 20px;
+    text-align: justify;
+    background-color: rgb(173, 173, 173);
+    color: black;
+    font-family: sans-serif;
+    font-size: 20px;
+}
+
+.negy {
+    width: 398px;
+    border: 1px solid black;
+    padding: 20px;
+    text-align: justify;
+    background-color: rgb(173, 173, 173);
+    color: black;
+    font-family: sans-serif;
+    font-size: 20px;
+}
+
+.öt {
+    width: 398px;
+    border: 1px solid black;
+    padding: 20px;
+    text-align: justify;
+    background-color: rgb(173, 173, 173);
+    color: black;
+    font-family: sans-serif;
+    font-size: 20px;
+}
+
+.hat {
+    width: 398px;
+    border: 1px solid black;
+    padding: 20px;
+    text-align: justify;
+    background-color: rgb(173, 173, 173);
+    color: black;
+    font-family: sans-serif;
+    font-size: 20px;
+}
+
+.het {
+    width: 398px;
+    border: 1px solid black;
+    padding: 20px;
+    text-align: justify;
+    background-color: rgb(173, 173, 173);
+    color: black;
+    font-family: sans-serif;
+    font-size: 20px;
+}
+
+
+.kep {
+    width: 400px;
+    height: 234.31px;
+}
+
+
+.doboz {
+    background-color: #007bff;
+    border: none;
+    border-radius: 5px;
+    padding: 15px;
+    text-align: center;
+    color: rgb(150, 150, 150);
+    font-size: 30px;
+    opacity: 30%;
+    width: 400px;
+}
+.doboz:hover {
+    opacity: 100%;
+    color: white;
+}
+
+
+.lablec {
+    background-color: #333; 
+    color: white;
+    padding: 20px 20px 10px;
+    margin-top: 50px; 
+    font-family: Arial, sans-serif;
+    height: 220px;
+    width: 98%;
+}
+
+.lablec-törzs {
+    display: flex;
+    color: white;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.szöveg1 {
+    flex: 1;
+    margin: 10px;
+    min-width: 200px;
+}
+
+.szöveg1 h3 {
+    border-bottom: 2px solid #555;
+    color: white;
+    padding-bottom: 10px;
+}
+
+.szöveg1 ul {
+    list-style: none;
+    padding: 0;
+}
+
+.szöveg1 a {
+    color: #ccc;
+    text-decoration: none;
+}
+
+.lablec-also {
+    text-align: center;
+    margin-top: 30px;
+    border-top: 1px solid #444;
+    padding-top: 20px;
+    font-size: 0.8rem;
+    color: #888;
+}
+
+
+
+
